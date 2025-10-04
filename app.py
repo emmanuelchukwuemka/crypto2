@@ -1001,7 +1001,7 @@ def run_server():
         print(f"⚠️ Status check failed: {e}")
 
     print("\n🌐 Server Endpoints:")
-    print(f"   📍 Base URL: http://localhost:5000")
+    print(f"   📍 Base URL: http://localhost:8000")
     print(f"   📖 Documentation: GET /")
     print(f"   💚 Health Check: GET /health")
     print(f"   📊 System Status: GET /status")
@@ -1056,7 +1056,7 @@ def run_server():
     print("=" * 70)
 
     # Run the Flask server
-    port = int(os.getenv('PORT', 5000))
+    port = int(os.getenv('PORT', 8000))
     app.run(host='0.0.0.0', port=port, debug=False)
 
 # Production server entry point for gunicorn
